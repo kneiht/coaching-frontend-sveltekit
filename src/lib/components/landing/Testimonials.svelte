@@ -137,7 +137,7 @@
 				{#each testimonials as testimonial, i (testimonial.id)}
 					{#if i === currentIndex}
 						<div class="opacity-100 transition-opacity duration-500">
-							<div class="mb-4 text-accent-500">
+							<div class="mb-4 text-accent">
 								{#each Array(testimonial.rating) as _, i (i)}
 									<svg
 										xmlns="http://www.w3.org/2000/svg"
@@ -231,19 +231,19 @@
 
 		<div class="reveal mt-20 grid grid-cols-2 gap-8 text-center md:grid-cols-4">
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="mb-2 text-4xl font-bold text-accent-500">5+</div>
+				<div class="mb-2 text-4xl font-bold text-accent">5+</div>
 				<div class="text-white/90">Giờ tiết kiệm/tuần</div>
 			</div>
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="mb-2 text-4xl font-bold text-accent-500">1000+</div>
+				<div class="mb-2 text-4xl font-bold text-accent">1000+</div>
 				<div class="text-white/90">Tài nguyên sẵn có</div>
 			</div>
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="mb-2 text-4xl font-bold text-accent-500">500+</div>
+				<div class="mb-2 text-4xl font-bold text-accent">500+</div>
 				<div class="text-white/90">Giáo viên tin dùng</div>
 			</div>
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="mb-2 text-4xl font-bold text-accent-500">95%</div>
+				<div class="mb-2 text-4xl font-bold text-accent">95%</div>
 				<div class="text-white/90">Hài lòng về công cụ</div>
 			</div>
 		</div>

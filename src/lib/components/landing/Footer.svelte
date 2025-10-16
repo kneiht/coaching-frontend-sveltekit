@@ -8,7 +8,7 @@
 			<div>
 				<div class="mb-4">
 					<span class="font-display text-2xl font-bold">
-						English<span class="text-accent-500">Teacher</span>
+						English<span class="text-accent">Teacher</span>
 					</span>
 				</div>
 				<p class="mb-4 text-white/80">

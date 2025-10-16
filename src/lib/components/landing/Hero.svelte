@@ -82,15 +82,15 @@
 					class={`mt-12 grid transform grid-cols-3 gap-6 transition-all delay-400 duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}
 				>
 					<div class="text-center">
-						<div class="text-3xl font-bold text-accent-500">1000+</div>
+						<div class="text-3xl font-bold text-accent">1000+</div>
 						<div class="text-sm text-white/80">Tài nguyên</div>
 					</div>
 					<div class="text-center">
-						<div class="text-3xl font-bold text-accent-500">500+</div>
+						<div class="text-3xl font-bold text-accent">500+</div>
 						<div class="text-sm text-white/80">Giáo viên</div>
 					</div>
 					<div class="text-center">
-						<div class="text-3xl font-bold text-accent-500">95%</div>
+						<div class="text-3xl font-bold text-accent">95%</div>
 						<div class="text-sm text-white/80">Tiết kiệm Thời gian</div>
 					</div>
 				</div>
