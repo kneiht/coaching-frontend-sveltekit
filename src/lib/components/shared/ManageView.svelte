@@ -50,11 +50,11 @@
 		<div class="flex items-center space-x-2">
 			<span>View:</span>
 			<button
-				class="btn btn-sm btn-ghost {viewMode === 'card' ? 'btn-active' : ''}"
+				class="btn btn-ghost btn-sm {viewMode === 'card' ? 'btn-active' : ''}"
 				onclick={setCardView}>Card</button
 			>
 			<button
-				class="btn btn-sm btn-ghost {viewMode === 'table' ? 'btn-active' : ''}"
+				class="btn btn-ghost btn-sm {viewMode === 'table' ? 'btn-active' : ''}"
 				onclick={setTableView}>Table</button
 			>
 			<!-- TODO: Add Create/Add New button here -->

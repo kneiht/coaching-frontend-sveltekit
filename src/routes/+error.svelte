@@ -1,11 +1,11 @@
 <script lang="ts">
-	import background from '$lib/assets/backgrounds/background_1.webp';
-	import Header from '$lib/components/shared/Header.svelte';
+	import background from '$lib/assets/backgrounds/background.webp';
+	import Header from '$lib/components/landing/Header.svelte';
 	import { fade } from 'svelte/transition';
 </script>
 
 <svelte:head>
-	<title>Không tìm thấy trang - ChillTeacher</title>
+	<title>Không tìm thấy trang</title>
 	<link
 		href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
 		rel="stylesheet"
@@ -48,76 +48,6 @@
 		padding: 3rem;
 	}
 
-	/* Overlay màu tối */
-	.error-container::before {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background: rgba(90, 101, 152, 0.512);
-		z-index: 1;
-	}
-
-	/* Hiệu ứng sao lấp lánh */
-	.stars {
-		position: absolute;
-		top: 0;
-		left: 0;
-		width: 100%;
-		height: 100%;
-		z-index: 2;
-		background: transparent;
-		overflow: hidden;
-	}
-
-	.stars::after {
-		content: '';
-		position: absolute;
-		top: 0;
-		left: 0;
-		width: 100%;
-		height: 100%;
-		background-image:
-			radial-gradient(2px 2px at 20px 30px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 40px 70px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 50px 160px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 90px 40px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 130px 80px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 160px 120px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 200px 20px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 240px 60px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 280px 100px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 320px 40px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 360px 80px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 400px 120px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 440px 60px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 480px 20px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 520px 80px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 560px 40px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 600px 100px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 640px 60px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 680px 20px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 720px 80px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 760px 40px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 800px 100px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 840px 60px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 880px 20px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 920px 80px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 960px 40px, white, rgba(0, 0, 0, 0)),
-			radial-gradient(2px 2px at 1000px 100px, white, rgba(0, 0, 0, 0));
-		background-size: 1000px 1000px;
-		animation: twinkle 8s linear infinite;
-		opacity: 0.3;
-	}
-
-	@keyframes twinkle {
-		0% {
-			transform: translateY(0);
-		}
-		100% {
-			transform: translateY(-1000px);
-		}
-	}
-
 	/* Nội dung chính */
 	.content {
 		position: relative;
@@ -145,15 +75,6 @@
 		text-shadow: 0 0 20px rgba(110, 142, 251, 0.4);
 		animation: pulse 3s infinite alternate;
 		position: relative;
-	}
-
-	@keyframes pulse {
-		0% {
-			transform: scale(1);
-		}
-		100% {
-			transform: scale(1.05);
-		}
 	}
 
 	/* Thông báo lỗi */

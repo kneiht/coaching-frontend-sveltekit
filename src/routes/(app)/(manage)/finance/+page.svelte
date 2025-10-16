@@ -15,8 +15,8 @@
 	});
 </script>
 
-<div class="bg-base-200 min-h-screen space-y-6 p-4">
-	<h1 class="text-base-content text-xl font-bold">Manage Finance</h1>
+<div class="min-h-screen space-y-6 bg-base-200 p-4">
+	<h1 class="text-xl font-bold text-base-content">Manage Finance</h1>
 
 	<div class="stats shadow">
 		<div class="stat">

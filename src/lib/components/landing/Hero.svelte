@@ -16,10 +16,10 @@
 </script>
 
 <section
-	class="bg-primary-500 relative flex min-h-screen items-center justify-center overflow-hidden"
+	class="relative flex min-h-screen items-center justify-center overflow-hidden bg-primary-500"
 >
 	<!-- Background pattern/image -->
-	<div class="from-primary-600 to-primary-500 absolute inset-0 z-0 bg-gradient-to-r"></div>
+	<div class="absolute inset-0 z-0 bg-gradient-to-r from-primary-600 to-primary-500"></div>
 	<div class="absolute inset-0 z-0 opacity-10">
 		<svg
 			viewBox="0 0 100 100"
@@ -35,7 +35,7 @@
 		</svg>
 	</div>
 
-	<div class="absolute right-0 top-0 z-0 h-full w-full opacity-20 md:w-1/2">
+	<div class="absolute top-0 right-0 z-0 h-full w-full opacity-20 md:w-1/2">
 		<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
 			<path
 				fill="#FFFFFF"
@@ -45,7 +45,7 @@
 		</svg>
 	</div>
 
-	<div class="container relative z-10 mx-auto px-4 pb-16 pt-24 md:px-8 md:pb-24 md:pt-32">
+	<div class="relative z-10 container mx-auto px-4 pt-24 pb-16 md:px-8 md:pt-32 md:pb-24">
 		<div class="grid items-center gap-12 md:grid-cols-2">
 			<!-- Text content -->
 			<div class="max-w-xl text-white">
@@ -79,18 +79,18 @@
 				</div>
 
 				<div
-					class={`delay-400 mt-12 grid transform grid-cols-3 gap-6 transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}
+					class={`mt-12 grid transform grid-cols-3 gap-6 transition-all delay-400 duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}
 				>
 					<div class="text-center">
-						<div class="text-accent-500 text-3xl font-bold">1000+</div>
+						<div class="text-3xl font-bold text-accent-500">1000+</div>
 						<div class="text-sm text-white/80">Tài nguyên</div>
 					</div>
 					<div class="text-center">
-						<div class="text-accent-500 text-3xl font-bold">500+</div>
+						<div class="text-3xl font-bold text-accent-500">500+</div>
 						<div class="text-sm text-white/80">Giáo viên</div>
 					</div>
 					<div class="text-center">
-						<div class="text-accent-500 text-3xl font-bold">95%</div>
+						<div class="text-3xl font-bold text-accent-500">95%</div>
 						<div class="text-sm text-white/80">Tiết kiệm Thời gian</div>
 					</div>
 				</div>
@@ -113,7 +113,7 @@
 					<!-- Floating card elements -->
 					<div class="absolute -bottom-5 -left-5 max-w-[160px] rounded-lg bg-white p-4 shadow-lg">
 						<div class="mb-2 flex items-center gap-2">
-							<div class="bg-primary-500 flex h-8 w-8 items-center justify-center rounded-full">
+							<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary-500">
 								<svg
 									xmlns="http://www.w3.org/2000/svg"
 									class="h-4 w-4 text-white"
@@ -132,10 +132,10 @@
 						<p class="text-xs text-gray-600">Slide & worksheet làm sẵn</p>
 					</div>
 
-					<div class="absolute -right-5 -top-5 max-w-[160px] rounded-lg bg-white p-4 shadow-lg">
+					<div class="absolute -top-5 -right-5 max-w-[160px] rounded-lg bg-white p-4 shadow-lg">
 						<div class="mb-2 flex items-center gap-2">
 							<div
-								class="bg-accent-500 flex h-8 w-8 items-center justify-center rounded-full"
+								class="flex h-8 w-8 items-center justify-center rounded-full bg-accent-500"
 							></div>
 							<span class="font-medium text-gray-800">Tương tác HS</span>
 						</div>
@@ -147,7 +147,7 @@
 	</div>
 
 	<!-- Wave divider -->
-	<div class="absolute bottom-0 left-0 right-0">
+	<div class="absolute right-0 bottom-0 left-0">
 		<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="h-auto w-full">
 			<path
 				fill="#ffffff"

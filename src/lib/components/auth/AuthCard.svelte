@@ -64,7 +64,7 @@
 	in:fade={{ duration: 300 }}
 >
 	<div class="mb-8 text-center">
-		<img class="mx-auto h-12 w-auto" src={favicon} alt="ChillTeacher Logo" />
+		<img class="mx-auto h-12 w-auto" src={favicon} alt="EnglishCoaching Logo" />
 		<h2 class="glass-title mt-4 font-display text-2xl font-semibold text-white">{title}</h2>
 	</div>
 	<div class="glass-content">

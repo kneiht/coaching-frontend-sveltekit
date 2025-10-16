@@ -25,7 +25,7 @@
 			name: 'Văn phòng TP. Hồ Chí Minh',
 			address: 'Lầu 3, Tòa nhà XYZ, 456 Nguyễn Thị Minh Khai, Quận 3, TP. HCM',
 			phone: '028 9876 5432', // Vietnamese phone format
-			email: 'hotro.hcm@chillteacher.vn',
+			email: 'hotro.hcm@EnglishCoaching.vn',
 			hours: 'Thứ Hai - Thứ Sáu: 8:30 - 17:30'
 		}
 	];
@@ -34,9 +34,9 @@
 <section id="contact" class="section bg-gray-50">
 	<div class="container mx-auto px-4 md:px-8">
 		<div class="mx-auto mb-16 max-w-3xl text-center">
-			<h2 class="text-primary-500 reveal mb-6">Liên hệ với chúng tôi</h2>
+			<h2 class="reveal mb-6 text-primary-500">Liên hệ với chúng tôi</h2>
 			<p class="reveal text-lg text-gray-600">
-				Bạn có câu hỏi hoặc cần hỗ trợ? Đội ngũ ChillTeacher luôn sẵn sàng giúp đỡ bạn.
+				Bạn có câu hỏi hoặc cần hỗ trợ? Đội ngũ EnglishCoaching luôn sẵn sàng giúp đỡ bạn.
 			</p>
 		</div>
 
@@ -56,7 +56,7 @@
 								id="name"
 								bind:value={name}
 								required
-								class="focus:ring-primary-500 focus:border-primary-500 w-full rounded-lg border border-gray-300 px-4 py-2 focus:ring-2"
+								class="w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-primary-500 focus:ring-2 focus:ring-primary-500"
 								placeholder="Nguyễn Văn A"
 							/>
 						</div>
@@ -71,7 +71,7 @@
 									id="email"
 									bind:value={email}
 									required
-									class="focus:ring-primary-500 focus:border-primary-500 w-full rounded-lg border border-gray-300 px-4 py-2 focus:ring-2"
+									class="w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-primary-500 focus:ring-2 focus:ring-primary-500"
 									placeholder="email@example.com"
 								/>
 							</div>
@@ -84,7 +84,7 @@
 									type="tel"
 									id="phone"
 									bind:value={phone}
-									class="focus:ring-primary-500 focus:border-primary-500 w-full rounded-lg border border-gray-300 px-4 py-2 focus:ring-2"
+									class="w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-primary-500 focus:ring-2 focus:ring-primary-500"
 									placeholder="09xxxxxxxx"
 								/>
 							</div>
@@ -99,13 +99,13 @@
 								bind:value={message}
 								rows="4"
 								required
-								class="focus:ring-primary-500 focus:border-primary-500 w-full rounded-lg border border-gray-300 px-4 py-2 focus:ring-2"
+								class="w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-primary-500 focus:ring-2 focus:ring-primary-500"
 								placeholder="Bạn cần chúng tôi hỗ trợ điều gì?"
 							></textarea>
 						</div>
 
 						<div>
-							<button type="submit" class="btn btn-primary w-full" disabled={!isFormValid}>
+							<button type="submit" class="btn w-full btn-primary" disabled={!isFormValid}>
 								Gửi tin nhắn
 							</button>
 						</div>
@@ -127,7 +127,7 @@
 			<div class="reveal">
 				<!-- Map placeholder -->
 				<div class="mb-8 h-64 overflow-hidden rounded-xl bg-gray-200">
-					<div class="bg-primary-50 flex h-full items-center justify-center">
+					<div class="flex h-full items-center justify-center bg-primary-50">
 						<div class="text-center">
 							<span class="text-primary-500">Bản đồ tương tác sẽ hiển thị ở đây</span>
 						</div>
@@ -165,7 +165,7 @@
 					<div class="flex space-x-4">
 						<a
 							href="/"
-							class="bg-primary-500 hover:bg-primary-600 flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors"
+							class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-500 text-white transition-colors hover:bg-primary-600"
 							aria-label="Facebook"
 						>
 							<svg
@@ -191,7 +191,7 @@
             -->
 						<a
 							href="/"
-							class="bg-primary-500 hover:bg-primary-600 flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors"
+							class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-500 text-white transition-colors hover:bg-primary-600"
 							aria-label="YouTube"
 						>
 							<svg

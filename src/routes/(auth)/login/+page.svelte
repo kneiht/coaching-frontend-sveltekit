@@ -93,7 +93,7 @@
 </script>
 
 <svelte:head>
-	<title>Đăng nhập - ChillTeacher</title>
+	<title>Đăng nhập - EnglishCoaching</title>
 </svelte:head>
 
 <AuthCard

@@ -182,7 +182,7 @@
 <section id="courses" class="section bg-gray-50">
 	<div class="container mx-auto px-4 md:px-8">
 		<div class="mx-auto mb-16 max-w-3xl text-center">
-			<h2 class="text-primary-500 reveal mb-6">Our Language Courses</h2>
+			<h2 class="reveal mb-6 text-primary-500">Our Language Courses</h2>
 			<p class="reveal text-lg text-gray-600">
 				Discover our wide range of language programs designed to help you achieve your specific
 				goals, whether for business, travel, or personal growth.
@@ -231,12 +231,12 @@
 							class="h-full w-full object-cover transition-transform duration-500 hover:scale-110"
 						/>
 						<div
-							class="bg-accent-500 absolute top-4 left-4 rounded px-2 py-1 text-xs font-medium text-white"
+							class="absolute top-4 left-4 rounded bg-accent-500 px-2 py-1 text-xs font-medium text-white"
 						>
 							{course.language}
 						</div>
 						<div
-							class="text-primary-500 absolute top-4 right-4 rounded bg-white/90 px-2 py-1 text-xs font-medium backdrop-blur-sm"
+							class="absolute top-4 right-4 rounded bg-white/90 px-2 py-1 text-xs font-medium text-primary-500 backdrop-blur-sm"
 						>
 							{course.level}
 						</div>
@@ -251,7 +251,7 @@
 							<div class="flex items-center text-sm text-gray-600">
 								<svg
 									xmlns="http://www.w3.org/2000/svg"
-									class="text-primary-500 mr-1 h-4 w-4"
+									class="mr-1 h-4 w-4 text-primary-500"
 									fill="none"
 									viewBox="0 0 24 24"
 									stroke="currentColor"
@@ -269,7 +269,7 @@
 							<div class="flex items-center text-sm text-gray-600">
 								<svg
 									xmlns="http://www.w3.org/2000/svg"
-									class="text-primary-500 mr-1 h-4 w-4"
+									class="mr-1 h-4 w-4 text-primary-500"
 									fill="none"
 									viewBox="0 0 24 24"
 									stroke="currentColor"
@@ -286,8 +286,8 @@
 						</div>
 
 						<div class="mt-4 flex items-center justify-between">
-							<span class="text-primary-500 text-xl font-bold">{course.price}</span>
-							<a href={`#course-${course.id}`} class="btn-outline btn-sm px-4 py-2 text-sm"
+							<span class="text-xl font-bold text-primary-500">{course.price}</span>
+							<a href={`#course-${course.id}`} class="px-4 py-2 text-sm btn-outline btn-sm"
 								>Learn More</a
 							>
 						</div>
@@ -306,7 +306,7 @@
 
 		<!-- Call to action -->
 		<div
-			class="bg-primary-500 reveal relative mt-20 overflow-hidden rounded-2xl p-8 text-white md:p-12"
+			class="reveal relative mt-20 overflow-hidden rounded-2xl bg-primary-500 p-8 text-white md:p-12"
 		>
 			<div class="absolute inset-0 opacity-10">
 				<svg
@@ -330,12 +330,12 @@
 					goals, and learning style.
 				</p>
 				<div class="flex flex-col gap-4 sm:flex-row">
-					<a href="/#contact" class="btn text-primary-500 bg-white hover:bg-gray-100"
+					<a href="/#contact" class="btn bg-white text-primary-500 hover:bg-gray-100"
 						>Schedule a Consultation</a
 					>
 					<a
 						href="/#assessment"
-						class="btn bg-primary-400 bg-opacity-50 hover:bg-opacity-70 text-white"
+						class="bg-opacity-50 hover:bg-opacity-70 btn bg-primary-400 text-white"
 						>Take Level Assessment</a
 					>
 				</div>

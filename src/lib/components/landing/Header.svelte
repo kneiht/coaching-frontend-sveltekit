@@ -34,7 +34,7 @@
 					<span
 						class={`font-display text-2xl font-bold ${scrollY > 50 ? 'text-primary' : 'text-white'}`}
 					>
-						Chill<span class="text-accent">Teacher</span>
+						English<span class="text-accent">Coaching</span>
 					</span>
 				</a>
 			</div>
@@ -121,7 +121,7 @@
 		>
 			<div class="flex items-center justify-between px-4 py-6">
 				<span class="font-display text-2xl font-bold text-white">
-					Chill<span class="text-accent">Teacher</span>
+					English<span class="text-accent">Coaching</span>
 				</span>
 				<button onclick={toggleMenu} class="btn btn-circle btn-ghost" aria-label="Close menu">
 					<svg

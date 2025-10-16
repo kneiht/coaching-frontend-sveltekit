@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>ChillTeacher - Nâng tầm chất lượng cuộc sống của giáo viên</title>
+	<title>EnglishCoaching - Phương pháp học tiếng Anh hiệu quả nhất</title>
 </svelte:head>
 
 <Hero />

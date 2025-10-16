@@ -2,7 +2,7 @@
 </script>
 
 <svelte:head>
-	<title>ChillTeacher - Nâng tầm chất lượng cuộc sống của giáo viên</title>
+	<title>EnglishCoaching - Nâng tầm chất lượng cuộc sống của giáo viên</title>
 </svelte:head>
 
 <h1>Todo</h1>

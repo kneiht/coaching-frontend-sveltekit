@@ -18,12 +18,12 @@
 	let intervalId: ReturnType<typeof setInterval> | undefined;
 
 	// Add type annotation for the testimonials array
-	// Changed: Updated testimonial content for ChillTeacher
+	// Changed: Updated testimonial content for EnglishCoaching
 	const testimonials: Testimonial[] = [
 		{
 			id: 1,
 			quote:
-				'ChillTeacher đã thay đổi hoàn toàn cách tôi chuẩn bị bài giảng. Các slide và worksheet có sẵn giúp tôi tiết kiệm hàng giờ mỗi tuần!',
+				'EnglishCoaching đã thay đổi hoàn toàn cách tôi chuẩn bị bài giảng. Các slide và worksheet có sẵn giúp tôi tiết kiệm hàng giờ mỗi tuần!',
 			author: 'Cô Mai Anh',
 			position: 'Giáo viên Tiếng Anh THCS',
 			school: 'Trường THCS XYZ, Hà Nội', // Changed field name and content
@@ -56,7 +56,7 @@
 		{
 			id: 4,
 			quote:
-				'Là một giáo viên mới, tôi thấy kho tài liệu và cộng đồng chia sẻ kinh nghiệm trên ChillTeacher vô cùng giá trị. Tôi đã học hỏi được rất nhiều.',
+				'Là một giáo viên mới, tôi thấy kho tài liệu và cộng đồng chia sẻ kinh nghiệm trên EnglishCoaching vô cùng giá trị. Tôi đã học hỏi được rất nhiều.',
 			author: 'Thầy Minh Đức',
 			position: 'Giáo viên Tiếng Anh',
 			school: 'Trung tâm Anh ngữ GHI', // Changed field name and content
@@ -105,7 +105,7 @@
 	});
 </script>
 
-<section id="testimonials" class="section bg-primary-500 relative overflow-hidden text-white">
+<section id="testimonials" class="section relative overflow-hidden bg-primary-500 text-white">
 	<!-- Background patterns -->
 	<div class="absolute inset-0 opacity-10">
 		<svg
@@ -122,11 +122,11 @@
 		</svg>
 	</div>
 
-	<div class="container relative z-10 mx-auto px-4 md:px-8">
+	<div class="relative z-10 container mx-auto px-4 md:px-8">
 		<div class="mx-auto mb-16 max-w-3xl text-center">
-			<h2 class="reveal mb-6 text-white">Giáo viên nói gì về ChillTeacher?</h2>
+			<h2 class="reveal mb-6 text-white">Giáo viên nói gì về EnglishCoaching?</h2>
 			<p class="reveal text-lg text-white/90">
-				Lắng nghe chia sẻ từ các giáo viên đã và đang sử dụng ChillTeacher để nâng cao hiệu quả
+				Lắng nghe chia sẻ từ các giáo viên đã và đang sử dụng EnglishCoaching để nâng cao hiệu quả
 				giảng dạy và tiết kiệm thời gian.
 			</p>
 		</div>
@@ -137,7 +137,7 @@
 				{#each testimonials as testimonial, i (testimonial.id)}
 					{#if i === currentIndex}
 						<div class="opacity-100 transition-opacity duration-500">
-							<div class="text-accent-500 mb-4">
+							<div class="mb-4 text-accent-500">
 								{#each Array(testimonial.rating) as _, i (i)}
 									<svg
 										xmlns="http://www.w3.org/2000/svg"
@@ -152,7 +152,7 @@
 								{/each}
 							</div>
 
-							<p class="mb-8 text-xl italic text-gray-800 md:text-2xl">"{testimonial.quote}"</p>
+							<p class="mb-8 text-xl text-gray-800 italic md:text-2xl">"{testimonial.quote}"</p>
 
 							<div class="flex items-center">
 								<img
@@ -174,7 +174,7 @@
 				<!-- Navigation arrows -->
 				<button
 					onclick={prev}
-					class="bg-primary-500 hover:bg-primary-600 focus:ring-primary-500 absolute left-4 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full text-white shadow-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2"
+					class="absolute top-1/2 left-4 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-primary-500 text-white shadow-lg transition-colors hover:bg-primary-600 focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:outline-none"
 					aria-label="Xem nhận xét trước"
 				>
 					<svg
@@ -195,7 +195,7 @@
 
 				<button
 					onclick={next}
-					class="bg-primary-500 hover:bg-primary-600 focus:ring-primary-500 absolute right-4 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full text-white shadow-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2"
+					class="absolute top-1/2 right-4 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-primary-500 text-white shadow-lg transition-colors hover:bg-primary-600 focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:outline-none"
 					aria-label="Xem nhận xét tiếp theo"
 				>
 					<svg
@@ -231,19 +231,19 @@
 
 		<div class="reveal mt-20 grid grid-cols-2 gap-8 text-center md:grid-cols-4">
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="text-accent-500 mb-2 text-4xl font-bold">5+</div>
+				<div class="mb-2 text-4xl font-bold text-accent-500">5+</div>
 				<div class="text-white/90">Giờ tiết kiệm/tuần</div>
 			</div>
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="text-accent-500 mb-2 text-4xl font-bold">1000+</div>
+				<div class="mb-2 text-4xl font-bold text-accent-500">1000+</div>
 				<div class="text-white/90">Tài nguyên sẵn có</div>
 			</div>
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="text-accent-500 mb-2 text-4xl font-bold">500+</div>
+				<div class="mb-2 text-4xl font-bold text-accent-500">500+</div>
 				<div class="text-white/90">Giáo viên tin dùng</div>
 			</div>
 			<div class="rounded-lg bg-white/10 p-6 backdrop-blur-sm">
-				<div class="text-accent-500 mb-2 text-4xl font-bold">95%</div>
+				<div class="mb-2 text-4xl font-bold text-accent-500">95%</div>
 				<div class="text-white/90">Hài lòng về công cụ</div>
 			</div>
 		</div>

@@ -1,5 +1,6 @@
 import { isUserReady } from './user.store';
 import { isThemeReady } from './theme.store';
+
 export default function init(): Promise<boolean> {
 	return new Promise((resolve) => {
 		const interval = setInterval(() => {

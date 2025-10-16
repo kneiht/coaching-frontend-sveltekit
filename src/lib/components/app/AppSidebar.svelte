@@ -19,12 +19,12 @@
 </aside> -->
 
 <aside
-	class="card bg-base-100 sticky top-16 hidden h-[calc(100vh-4.5rem)] min-h-0 w-48 flex-col gap-2 px-1 py-6 shadow-sm transition-shadow duration-300 hover:shadow-xl lg:flex"
+	class="card sticky top-16 hidden h-[calc(100vh-4.5rem)] min-h-0 w-48 flex-col gap-2 bg-base-100 px-1 py-6 shadow-sm transition-shadow duration-300 hover:shadow-xl lg:flex"
 >
 	<div class="card-body px-2">
 		<nav class="flex flex-col gap-1">
 			{#each items as item, i (i)}
-				<a href={item.href} class="btn btn-ghost w-full" style="justify-content: start;">
+				<a href={item.href} class="btn w-full btn-ghost" style="justify-content: start;">
 					<span class="text-lg">{item.icon}</span>
 					<span class="">{item.name}</span>
 				</a>

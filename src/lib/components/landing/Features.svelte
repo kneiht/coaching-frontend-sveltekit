@@ -42,7 +42,7 @@
 <section id="features" class="section bg-white">
 	<div class="container mx-auto px-4 md:px-8">
 		<div class="mx-auto mb-16 max-w-3xl text-center">
-			<h2 class="text-primary-500 reveal mb-6">Tại sao chọn ChillTeacher?</h2>
+			<h2 class="reveal mb-6 text-primary-500">Tại sao chọn EnglishCoaching?</h2>
 			<p class="reveal text-lg text-gray-600">
 				Chúng tôi cung cấp bộ công cụ toàn diện giúp giáo viên tiếng Anh tối ưu hóa quy trình làm
 				việc, nâng cao chất lượng bài giảng và tạo hứng thú cho học sinh.
@@ -56,7 +56,7 @@
 					style="transition-delay: {i * 100}ms"
 				>
 					<div
-						class="bg-primary-50 text-primary-500 mb-4 flex h-12 w-12 items-center justify-center rounded-lg"
+						class="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-primary-50 text-primary-500"
 					>
 						{#if feature.icon === 'crm'}
 							<svg

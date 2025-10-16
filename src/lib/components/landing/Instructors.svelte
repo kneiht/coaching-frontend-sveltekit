@@ -8,7 +8,7 @@
 				'https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80', // Placeholder image
 			credentials: 'Thạc sĩ Giáo dục học, ĐH Sư phạm Hà Nội', // Changed credentials
 			experience: '15+ năm kinh nghiệm giảng dạy Tiếng Anh', // Changed experience
-			bio: 'Cô Lan Anh đảm bảo các công cụ của ChillTeacher phù hợp với thực tiễn giảng dạy và hiệu quả sư phạm.', // Changed bio
+			bio: 'Cô Lan Anh đảm bảo các công cụ của EnglishCoaching phù hợp với thực tiễn giảng dạy và hiệu quả sư phạm.', // Changed bio
 			social: {
 				linkedin: '#',
 				twitter: '#'
@@ -21,7 +21,7 @@
 				'https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80', // Placeholder image
 			credentials: 'Kỹ sư Phần mềm, ĐH Bách Khoa', // Changed credentials
 			experience: '10+ năm phát triển ứng dụng giáo dục', // Changed experience
-			bio: 'Anh Quân dẫn dắt đội ngũ kỹ thuật xây dựng nền tảng ChillTeacher mạnh mẽ, ổn định và dễ sử dụng.', // Changed bio
+			bio: 'Anh Quân dẫn dắt đội ngũ kỹ thuật xây dựng nền tảng EnglishCoaching mạnh mẽ, ổn định và dễ sử dụng.', // Changed bio
 			social: {
 				linkedin: '#',
 				twitter: '#'
@@ -47,7 +47,7 @@
 				'https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80', // Placeholder image
 			credentials: 'Tiến sĩ Ngôn ngữ Anh', // Changed credentials
 			experience: '12+ năm biên soạn tài liệu giảng dạy', // Changed experience
-			bio: 'Thầy Nam chịu trách nhiệm xây dựng kho tài liệu, bài tập và slide chất lượng cao cho ChillTeacher.', // Changed bio
+			bio: 'Thầy Nam chịu trách nhiệm xây dựng kho tài liệu, bài tập và slide chất lượng cao cho EnglishCoaching.', // Changed bio
 			social: {
 				linkedin: '#',
 				twitter: '#'
@@ -59,7 +59,7 @@
 <section id="team" class="section bg-white">
 	<div class="container mx-auto px-4 md:px-8">
 		<div class="mx-auto mb-16 max-w-3xl text-center">
-			<h2 class="text-primary-500 reveal mb-6">Gặp gỡ Đội ngũ Chuyên gia</h2>
+			<h2 class="reveal mb-6 text-primary-500">Gặp gỡ Đội ngũ Chuyên gia</h2>
 			<p class="reveal text-lg text-gray-600">
 				Đội ngũ của chúng tôi gồm các nhà giáo dục tâm huyết và chuyên gia công nghệ, cùng nhau tạo
 				ra những công cụ tốt nhất cho giáo viên tiếng Anh.
@@ -78,7 +78,7 @@
 
 					<div class="p-6">
 						<div
-							class="bg-accent-500 mb-3 inline-block rounded px-2 py-1 text-xs font-medium text-white"
+							class="mb-3 inline-block rounded bg-accent-500 px-2 py-1 text-xs font-medium text-white"
 						>
 							{member.role}
 						</div>
@@ -86,8 +86,8 @@
 						<h3 class="mb-1 text-xl font-semibold text-gray-800">{member.name}</h3>
 						<p class="mb-3 text-sm text-gray-500">{member.credentials}</p>
 
-						<div class="bg-primary-50 mb-4 rounded p-3">
-							<p class="text-primary-700 text-sm">{member.experience}</p>
+						<div class="mb-4 rounded bg-primary-50 p-3">
+							<p class="text-sm text-primary-700">{member.experience}</p>
 						</div>
 
 						<p class="mb-4 text-sm text-gray-600">{member.bio}</p>
@@ -95,7 +95,7 @@
 						<div class="flex items-center space-x-3">
 							<a
 								href={member.social.linkedin}
-								class="hover:text-primary-500 text-gray-400 transition-colors"
+								class="text-gray-400 transition-colors hover:text-primary-500"
 								aria-label="LinkedIn"
 							>
 								<svg
@@ -111,7 +111,7 @@
 							</a>
 							<a
 								href={member.social.twitter}
-								class="hover:text-primary-500 text-gray-400 transition-colors"
+								class="text-gray-400 transition-colors hover:text-primary-500"
 								aria-label="Twitter"
 							>
 							</a>
@@ -125,7 +125,7 @@
 			class="reveal mt-16 flex flex-col items-center gap-8 rounded-2xl bg-gray-50 p-8 md:flex-row md:p-12"
 		>
 			<div class="md:w-1/2">
-				<h3 class="mb-4 text-2xl font-bold text-gray-800">Tham gia cùng ChillTeacher</h3>
+				<h3 class="mb-4 text-2xl font-bold text-gray-800">Tham gia cùng EnglishCoaching</h3>
 				<p class="mb-6 text-gray-600">
 					Bạn là nhà giáo dục, nhà phát triển, hay nhà thiết kế tâm huyết với việc cải thiện công cụ
 					dạy học? Chúng tôi luôn tìm kiếm những tài năng để cùng phát triển.

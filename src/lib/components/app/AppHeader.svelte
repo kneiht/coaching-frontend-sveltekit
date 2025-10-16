@@ -43,7 +43,7 @@
 			<!-- Logo -->
 			<a href="/dashboard" class="flex items-center">
 				<span class="font-display text-2xl font-bold tracking-tight text-primary-500">
-					Chill<span class="text-accent-500">Teacher</span>
+					English<span class="text-accent-500">Teacher</span>
 				</span>
 			</a>
 

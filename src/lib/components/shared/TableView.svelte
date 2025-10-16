@@ -30,7 +30,7 @@
 	let { items = [], tableHeader, tableBody, zebra = false, hover = false }: Props = $props();
 </script>
 
-<div class="bg-base-100 overflow-x-auto rounded-lg shadow">
+<div class="overflow-x-auto rounded-lg bg-base-100 shadow">
 	<table class="table w-full {zebra ? 'table-zebra' : ''}">
 		<!-- Table header -->
 		<thead>

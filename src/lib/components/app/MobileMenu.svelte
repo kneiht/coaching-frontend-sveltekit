@@ -16,15 +16,15 @@
 
 <div
 	transition:fade={{ duration: 200 }}
-	class="bg-primary fixed inset-0 z-50 flex flex-col lg:hidden"
+	class="fixed inset-0 z-50 flex flex-col bg-primary lg:hidden"
 >
 	<div class="flex items-center justify-between px-4 py-6">
 		<span class="font-display text-2xl font-bold text-white">
-			Chill<span class="text-accent">Teacher</span>
+			English<span class="text-accent">Coaching</span>
 		</span>
 		<button
 			onclick={handleMobileMenuClose}
-			class="btn btn-ghost btn-circle"
+			class="btn btn-circle btn-ghost"
 			aria-label="Close menu"
 		>
 			<svg
@@ -48,7 +48,7 @@
 			<div class="flex flex-col gap-1">
 				<button
 					onclick={() => toggleExpand(i)}
-					class="btn btn-ghost hover:text-accent flex cursor-pointer select-none items-center justify-between text-xl text-white"
+					class="btn flex cursor-pointer items-center justify-between text-xl text-white btn-ghost select-none hover:text-accent"
 				>
 					<div class="flex items-center gap-3">
 						{#if navItem.icon}
@@ -74,7 +74,7 @@
 							{#each navItem.sidebarItems as sidebarItem, j (j)}
 								<a
 									href={sidebarItem.href}
-									class="btn btn-ghost hover:text-accent text-xl text-white"
+									class="btn text-xl text-white btn-ghost hover:text-accent"
 								>
 									{#if sidebarItem.icon}
 										<span class="text-xl">{sidebarItem.icon}</span>
