@@ -143,40 +143,6 @@ export class ApiAuthService implements AuthService {
         }
     }
 
-    // async googleLogin(googleRequest: GoogleLoginRequest): Promise<AuthResponse> {
-    //     try {
-    //         const response = await fetch('/api/auth/google', {
-    //             method: 'POST',
-    //             headers: { 'Content-Type': 'application/json' },
-    //             body: JSON.stringify({ credential: googleRequest.credential })
-    //         });
-
-    //         if (!response.ok) {
-    //             return {
-    //                 success: false,
-    //                 message: `Lỗi ${response.status}: ${response.statusText}`,
-    //                 // errorCode: response.status === 401 ? 'INVALID_GOOGLE_TOKEN' : 'SERVER_ERROR'
-    //             };
-    //         }
-
-    //         const data = await response.json() as AuthResponse;
-    //         const validatedData = data as AuthResponse;
-    //         // const validatedData = AuthResponseSchema.parse(data);
-
-    //         if (validatedData.data) {
-    //             setUser(validatedData.data);
-    //         }
-    //         return validatedData;
-    //     } catch (error) {
-    //         console.error('Lỗi khi đăng nhập bằng Google:', error);
-    //         return {
-    //             success: false,
-    //             message: 'Đã xảy ra lỗi khi kết nối đến máy chủ. Vui lòng thử lại sau.',
-    //             // errorCode: 'NETWORK_ERROR'
-    //         };
-    //     }
-    // }
-
 
     // Hàm kiểm tra xem người dùng đã đăng nhập chưa
     isAuthenticated(): boolean {
