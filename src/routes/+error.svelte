@@ -1,6 +1,6 @@
 <script lang="ts">
-	import background from '$assets/backgrounds/background_1.webp';
-	import Header from '$components/shared/Header.svelte';
+	import background from '$lib/assets/backgrounds/background_1.webp';
+	import Header from '$lib/components/shared/Header.svelte';
 	import { fade } from 'svelte/transition';
 </script>
 

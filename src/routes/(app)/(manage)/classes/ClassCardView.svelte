@@ -1,5 +1,5 @@
 <script lang="ts">
-	import CardView from '$components/shared/CardView.svelte';
+	import CardView from '$lib/components/shared/CardView.svelte';
 
 	// Define the expected structure for the 'classes' prop using an interface
 	interface Class {
@@ -38,9 +38,9 @@
 		<p><span class="font-medium">Students:</span> {cls.students}</p>
 		<p><span class="font-medium">Room:</span> {cls.room}</p>
 
-		<div class="card-actions mt-4 justify-end">
+		<div class="mt-4 card-actions justify-end">
 			<button class="btn btn-sm btn-primary" onclick={() => viewDetails(cls)}> Details </button>
-			<button class="btn btn-sm btn-ghost" onclick={() => editClass(cls)}> Edit </button>
+			<button class="btn btn-ghost btn-sm" onclick={() => editClass(cls)}> Edit </button>
 		</div>
 	{/snippet}
 </CardView>

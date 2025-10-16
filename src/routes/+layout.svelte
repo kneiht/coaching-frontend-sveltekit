@@ -1,6 +1,6 @@
 <script lang="ts">
 	import '../app.css';
-	import init from '../stores/init';
+	import init from '$lib/stores/init';
 	let { children } = $props();
 
 	$effect(() => {

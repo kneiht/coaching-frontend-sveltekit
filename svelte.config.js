@@ -19,12 +19,7 @@ const config = {
 			}
 		},
 		alias: {
-			'$components/*': path.resolve('src/components/*'),
-			'$stores/*': path.resolve('src/stores/*'),
-			'$utils/*': path.resolve('src/utils/*'),
-			'$domain/*': path.resolve('src/domain/*'),
-			'$types/*': path.resolve('src/types/*'),
-			'$assets/*': path.resolve('src/assets/*')
+			'$lib/*': path.resolve('src/lib/*')
 		}
 	},
 	compilerOptions: {

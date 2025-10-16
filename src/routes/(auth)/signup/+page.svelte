@@ -1,11 +1,11 @@
 <script lang="ts">
-	import AuthCard from '$components/auth/AuthCard.svelte';
+	import AuthCard from '$lib/components/auth/AuthCard.svelte';
 	import { goto } from '$app/navigation';
 	import { browser } from '$app/environment';
 
 	// Import interface và ServiceFactory
-	import type { SignupRequest } from '$domain/user/user.interface';
-	import { ServiceFactory } from '$domain/service.factory';
+	import type { SignupRequest } from '$lib/domain/user/user.interface';
+	import { ServiceFactory } from '$lib/domain/service.factory';
 
 	// Lấy instance của AuthService từ ServiceFactory
 	const authService = ServiceFactory.getAuthService();

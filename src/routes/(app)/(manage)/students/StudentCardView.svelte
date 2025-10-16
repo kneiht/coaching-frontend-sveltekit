@@ -1,5 +1,5 @@
 <script lang="ts">
-	import CardView from '$components/shared/CardView.svelte';
+	import CardView from '$lib/components/shared/CardView.svelte';
 
 	// Define the structure for a student
 	interface Student {
@@ -39,9 +39,9 @@
 		<p><span class="font-medium">DOB:</span> {student.dob}</p>
 		<p><span class="font-medium">Guardian:</span> {student.guardian}</p>
 
-		<div class="card-actions mt-4 justify-end">
+		<div class="mt-4 card-actions justify-end">
 			<button class="btn btn-sm btn-primary" onclick={() => viewDetails(student)}> Details </button>
-			<button class="btn btn-sm btn-ghost" onclick={() => editStudent(student)}> Edit </button>
+			<button class="btn btn-ghost btn-sm" onclick={() => editStudent(student)}> Edit </button>
 		</div>
 	{/snippet}
 </CardView>

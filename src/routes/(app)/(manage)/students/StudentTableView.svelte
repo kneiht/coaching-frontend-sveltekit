@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TableView from '$components/shared/TableView.svelte';
+	import TableView from '$lib/components/shared/TableView.svelte';
 
 	// Define the structure for a student
 	interface Student {
@@ -47,7 +47,7 @@
 				<button class="btn btn-xs btn-primary" onclick={() => viewDetails(student)}>
 					Details
 				</button>
-				<button class="btn btn-xs btn-ghost" onclick={() => editStudent(student)}> Edit </button>
+				<button class="btn btn-ghost btn-xs" onclick={() => editStudent(student)}> Edit </button>
 			</div>
 		</td>
 	{/snippet}

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ManageView from '$components/shared/ManageView.svelte';
+	import ManageView from '$lib/components/shared/ManageView.svelte';
 	import SchoolCardView from './SchoolCardView.svelte';
 	import SchoolTableView from './SchoolTableView.svelte';
 

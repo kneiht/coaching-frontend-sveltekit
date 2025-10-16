@@ -1,8 +1,8 @@
 <script lang="ts">
-	import AppFooter from '$components/app/AppFooter.svelte';
-	import AppHeader from '$components/app/AppHeader.svelte';
-	import AppSidebar from '$components/app/AppSidebar.svelte';
-	import MobileMenu from '$components/app/MobileMenu.svelte';
+	import AppFooter from '$lib/components/app/AppFooter.svelte';
+	import AppHeader from '$lib/components/app/AppHeader.svelte';
+	import AppSidebar from '$lib/components/app/AppSidebar.svelte';
+	import MobileMenu from '$lib/components/app/MobileMenu.svelte';
 	let { children } = $props();
 
 	const sidebarItems = [
@@ -37,7 +37,7 @@
 	});
 </script>
 
-<div class="bg-base-300 text-base-content relative flex min-h-screen flex-col">
+<div class="relative flex min-h-screen flex-col bg-base-300 text-base-content">
 	{#if isMobileMenuOpen}
 		<MobileMenu {navItems} onClose={closeMobileMenu} />
 	{/if}
@@ -47,7 +47,7 @@
 		<!-- Ensure Sidebar is visible on large screens -->
 		<AppSidebar items={sidebarItems} />
 		<!-- Main content area -->
-		<main class="sticky top-16 h-[calc(100vh-4.5rem)] min-h-0 flex-1 overflow-auto px-4 pb-10 pt-5">
+		<main class="sticky top-16 h-[calc(100vh-4.5rem)] min-h-0 flex-1 overflow-auto px-4 pt-5 pb-10">
 			{@render children?.()}
 		</main>
 	</div>

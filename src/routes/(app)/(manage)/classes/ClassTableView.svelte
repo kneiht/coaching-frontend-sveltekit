@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TableView from '$components/shared/TableView.svelte';
+	import TableView from '$lib/components/shared/TableView.svelte';
 
 	// Define the expected structure for the 'classes' prop using an interface
 	interface Class {
@@ -45,7 +45,7 @@
 		<td>
 			<div class="flex space-x-2">
 				<button class="btn btn-xs btn-primary" onclick={() => viewRoster(cls)}> Roster </button>
-				<button class="btn btn-xs btn-ghost" onclick={() => editClass(cls)}> Edit </button>
+				<button class="btn btn-ghost btn-xs" onclick={() => editClass(cls)}> Edit </button>
 			</div>
 		</td>
 	{/snippet}

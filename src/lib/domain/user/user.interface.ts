@@ -1,4 +1,4 @@
-import type { Response } from '$domain/base/base.interface';
+import type { Response } from '$lib/domain/base/base.interface';
 
 export type AuthResponse = Response<User>;
 

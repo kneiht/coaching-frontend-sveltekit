@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Footer from '$components/shared/Footer.svelte';
-	import Header from '$components/shared/Header.svelte';
+	import Footer from '$lib/components/shared/Footer.svelte';
+	import Header from '$lib/components/shared/Header.svelte';
 
 	import { onMount } from 'svelte';
 	let { children } = $props();

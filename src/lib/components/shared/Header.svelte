@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { fade } from 'svelte/transition';
-	import { user } from '$stores/user.store';
+	import { user } from '$lib/stores/user.store';
 	let scrollY = $state(0);
 	let isMenuOpen = $state(false);
 
@@ -24,7 +24,7 @@
 </script>
 
 <header
-	class={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${scrollY > 50 ? 'bg-base-100 shadow-md' : 'bg-transparent'}`}
+	class={`fixed top-0 right-0 left-0 z-50 transition-all duration-300 ${scrollY > 50 ? 'bg-base-100 shadow-md' : 'bg-transparent'}`}
 >
 	<div class="container mx-auto">
 		<div class="navbar px-2 md:px-8">
@@ -45,35 +45,35 @@
 					<li>
 						<a
 							href="/#features"
-							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'hover:text-accent text-white'}`}
+							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'text-white hover:text-accent'}`}
 							>Tính năng</a
 						>
 					</li>
 					<li>
 						<a
 							href="/#tools"
-							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'hover:text-accent text-white'}`}
+							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'text-white hover:text-accent'}`}
 							>Công cụ</a
 						>
 					</li>
 					<li>
 						<a
 							href="/#pricing"
-							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'hover:text-accent text-white'}`}
+							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'text-white hover:text-accent'}`}
 							>Bảng giá</a
 						>
 					</li>
 					<li>
 						<a
 							href="/#faq"
-							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'hover:text-accent text-white'}`}
+							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'text-white hover:text-accent'}`}
 							>FAQ</a
 						>
 					</li>
 					<li>
 						<a
 							href="/#contact"
-							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'hover:text-accent text-white'}`}
+							class={`${scrollY > 50 ? 'text-base-content hover:text-primary' : 'text-white hover:text-accent'}`}
 							>Liên hệ</a
 						>
 					</li>
@@ -83,17 +83,17 @@
 			<!-- Desktop Auth Buttons -->
 			<div class="navbar-end hidden gap-2 lg:flex">
 				{#if $user}
-					<a href="/dashboard" class="btn btn-primary-with-outline">Trang quản lý</a>
+					<a href="/dashboard" class="btn-primary-with-outline btn">Trang quản lý</a>
 					<a href="/logout" class="btn btn-error">Đăng xuất</a>
 				{:else}
-					<a href="/login" class="btn btn-primary-with-outline">Đăng nhập</a>
+					<a href="/login" class="btn-primary-with-outline btn">Đăng nhập</a>
 					<a href="/signup" class="btn btn-accent">Đăng ký ngay</a>
 				{/if}
 			</div>
 
 			<!-- Mobile menu button -->
 			<div class="navbar-end lg:hidden">
-				<button onclick={toggleMenu} class="btn btn-ghost btn-circle" aria-label="Toggle menu">
+				<button onclick={toggleMenu} class="btn btn-circle btn-ghost" aria-label="Toggle menu">
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
 						class={`h-6 w-6 ${scrollY > 50 ? 'text-base-content' : 'text-white'}`}
@@ -117,13 +117,13 @@
 	{#if isMenuOpen}
 		<div
 			transition:fade={{ duration: 200 }}
-			class="bg-primary fixed inset-0 z-40 flex flex-col lg:hidden"
+			class="fixed inset-0 z-40 flex flex-col bg-primary lg:hidden"
 		>
 			<div class="flex items-center justify-between px-4 py-6">
 				<span class="font-display text-2xl font-bold text-white">
 					Chill<span class="text-accent">Teacher</span>
 				</span>
-				<button onclick={toggleMenu} class="btn btn-ghost btn-circle" aria-label="Close menu">
+				<button onclick={toggleMenu} class="btn btn-circle btn-ghost" aria-label="Close menu">
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
 						class="h-6 w-6 text-white"
@@ -144,40 +144,40 @@
 				<a
 					href="/#features"
 					onclick={closeMobileMenu}
-					class="btn btn-ghost hover:text-accent text-xl text-white">Tính năng</a
+					class="btn text-xl text-white btn-ghost hover:text-accent">Tính năng</a
 				>
 				<a
 					href="/#tools"
 					onclick={closeMobileMenu}
-					class="btn btn-ghost hover:text-accent text-xl text-white">Công cụ</a
+					class="btn text-xl text-white btn-ghost hover:text-accent">Công cụ</a
 				>
 				<a
 					href="/#pricing"
 					onclick={closeMobileMenu}
-					class="btn btn-ghost hover:text-accent text-xl text-white">Bảng giá</a
+					class="btn text-xl text-white btn-ghost hover:text-accent">Bảng giá</a
 				>
 				<a
 					href="/#faq"
 					onclick={closeMobileMenu}
-					class="btn btn-ghost hover:text-accent text-xl text-white">FAQ</a
+					class="btn text-xl text-white btn-ghost hover:text-accent">FAQ</a
 				>
 				<a
 					href="/#contact"
 					onclick={closeMobileMenu}
-					class="btn btn-ghost hover:text-accent text-xl text-white">Liên hệ</a
+					class="btn text-xl text-white btn-ghost hover:text-accent">Liên hệ</a
 				>
 				{#if $user}
 					<a
 						href="/dashboard"
 						onclick={closeMobileMenu}
-						class="btn btn-primary-with-outline mx-auto">Trang quản lý</a
+						class="btn-primary-with-outline btn mx-auto">Trang quản lý</a
 					>
-					<a href="/logout" onclick={closeMobileMenu} class="btn btn-error mx-auto">Đăng xuất</a>
+					<a href="/logout" onclick={closeMobileMenu} class="btn mx-auto btn-error">Đăng xuất</a>
 				{:else}
-					<a href="/login" onclick={closeMobileMenu} class="btn btn-primary-with-outline mx-auto"
+					<a href="/login" onclick={closeMobileMenu} class="btn-primary-with-outline btn mx-auto"
 						>Đăng nhập</a
 					>
-					<a href="/signup" onclick={closeMobileMenu} class="btn btn-accent mx-auto">Đăng ký ngay</a
+					<a href="/signup" onclick={closeMobileMenu} class="btn mx-auto btn-accent">Đăng ký ngay</a
 					>
 				{/if}
 			</nav>

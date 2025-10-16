@@ -1,5 +1,5 @@
 <script lang="ts">
-	import favicon from '$assets/favicon.png';
+	import favicon from '$lib/assets/favicon.png';
 	import { fade } from 'svelte/transition';
 
 	type Field = {
@@ -65,7 +65,7 @@
 >
 	<div class="mb-8 text-center">
 		<img class="mx-auto h-12 w-auto" src={favicon} alt="ChillTeacher Logo" />
-		<h2 class="font-display glass-title mt-4 text-2xl font-semibold text-white">{title}</h2>
+		<h2 class="glass-title mt-4 font-display text-2xl font-semibold text-white">{title}</h2>
 	</div>
 	<div class="glass-content">
 		<form class="space-y-6" onsubmit={handleSubmit}>
@@ -75,7 +75,7 @@
 					<div class="flex items-center justify-between">
 						<div class="flex items-center">
 							<input
-								class="text-primary-600 focus:ring-primary-500 h-4 w-4 rounded border-gray-300"
+								class="h-4 w-4 rounded border-gray-300 text-primary-600 focus:ring-primary-500"
 								id={field.id}
 								name={field.name}
 								type={field.type}
@@ -88,7 +88,7 @@
 							</div>
 						</div>
 						<div class="text-sm">
-							<a href="/#" class="text-primary-600 hover:text-primary-500 font-medium">
+							<a href="/#" class="font-medium text-primary-600 hover:text-primary-500">
 								Quên mật khẩu?
 							</a>
 						</div>
@@ -99,7 +99,7 @@
 							>{field.label}</label
 						>
 						<input
-							class="focus:ring-primary-500 focus:border-primary-500 w-full rounded-lg border border-gray-300 px-4 py-2 focus:ring-2"
+							class="w-full rounded-lg border border-gray-300 px-4 py-2 focus:border-primary-500 focus:ring-2 focus:ring-primary-500"
 							id={field.id}
 							name={field.name}
 							type={field.type}
@@ -127,7 +127,7 @@
 			<div>
 				<button
 					type="submit"
-					class="btn btn-primary flex w-full items-center justify-center"
+					class="btn flex w-full items-center justify-center btn-primary"
 					disabled={isLoading}
 				>
 					{#if isLoading}

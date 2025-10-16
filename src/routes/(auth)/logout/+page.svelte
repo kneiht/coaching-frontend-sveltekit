@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
-	import { ServiceFactory } from '$domain/service.factory';
-	import { resetUser } from '$stores/user.store';
+	import { ServiceFactory } from '$lib/domain/service.factory';
+	import { resetUser } from '$lib/stores/user.store';
 	// Lấy instance của AuthService từ ServiceFactory
 	const authService = ServiceFactory.getAuthService();
 
