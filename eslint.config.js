@@ -33,7 +33,10 @@ export default defineConfig(
 					ignorePushState: true,
 					ignoreReplaceState: true
 				}
-			]
+			],
+			// Enforce runes-only mode with ESLint rules
+			'svelte/require-event-dispatcher-types': 'error',
+			'svelte/no-unused-svelte-ignore': 'warn'
 		}
 	},
 	{
