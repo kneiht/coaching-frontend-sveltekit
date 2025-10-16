@@ -1,2 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
 @import 'tailwindcss';
-@import '@fontsource/fira-mono';
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+	name: 'light';
+	default: false;
+	prefersdark: false;
+	color-scheme: 'light';
+	--color-base-100: oklch(98% 0.002 247.839);
+	--color-base-200: oklch(96% 0.003 264.542);
+	--color-base-300: oklch(92% 0.006 264.531);
+	--color-base-content: oklch(21% 0.034 264.665);
+	--color-primary: oklch(32% 0.0822 246.06);
+
+	--color-primary-content: oklch(100% 0 0);
+	--color-secondary: oklch(55% 0.016 285.938);
+	--color-secondary-content: oklch(98% 0 0);
+	--color-accent: oklch(76% 0.1627 69.37);
+	--color-accent-content: oklch(98% 0.026 102.212);
+	--color-neutral: oklch(21% 0.034 264.665);
+	--color-neutral-content: oklch(98% 0.002 247.839);
+	--color-info: oklch(62% 0.214 259.815);
+	--color-info-content: oklch(97% 0.014 254.604);
+	--color-success: oklch(70% 0.14 182.503);
+	--color-success-content: oklch(98% 0.014 180.72);
+	--color-warning: oklch(70% 0.213 47.604);
+	--color-warning-content: oklch(98% 0.016 73.684);
+	--color-error: oklch(63% 0.237 25.331);
+	--color-error-content: oklch(97% 0.013 17.38);
+	--radius-selector: 0.5rem;
+	--radius-field: 0.5rem;
+	--radius-box: 1rem;
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+	--depth: 0;
+	--noise: 0;
+}
+
+@plugin "daisyui/theme" {
+	name: 'dark';
+	default: false;
+	--color-base-100: oklch(22% 0.019 237.69);
+	--color-base-200: oklch(20% 0.019 237.69);
+	--color-base-300: oklch(18% 0.019 237.69);
+	--color-base-content: oklch(77.383% 0.043 245.096);
+	--color-primary: oklch(74.703% 0.158 39.947);
+	--color-primary-content: oklch(14.94% 0.031 39.947);
+	--color-secondary: oklch(72.537% 0.177 2.72);
+	--color-secondary-content: oklch(14.507% 0.035 2.72);
+	--color-accent: oklch(71.294% 0.166 299.844);
+	--color-accent-content: oklch(14.258% 0.033 299.844);
+	--color-neutral: oklch(26% 0.019 237.69);
+	--color-neutral-content: oklch(70% 0.019 237.69);
+	--color-info: oklch(85.559% 0.085 206.015);
+	--color-info-content: oklch(17.111% 0.017 206.015);
+	--color-success: oklch(85.56% 0.085 144.778);
+	--color-success-content: oklch(17.112% 0.017 144.778);
+	--color-warning: oklch(85.569% 0.084 74.427);
+	--color-warning-content: oklch(17.113% 0.016 74.427);
+	--color-error: oklch(85.511% 0.078 16.886);
+	--color-error-content: oklch(17.102% 0.015 16.886);
+	--radius-selector: 0.5rem;
+	--radius-field: 0.5rem;
+	--radius-box: 1rem;
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+	--depth: 0;
+	--noise: 0;
+}
+
+@theme {
+	/* Font families */
+	--font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+	--font-display: 'Poppins', system-ui, -apple-system, sans-serif;
+
+	/* Primary colors */
+	--color-primary-50: #e6eff5;
+	--color-primary-100: #cce0eb;
+	--color-primary-200: #99c1d7;
+	--color-primary-300: #66a2c3;
+	--color-primary-400: #3383af;
+	--color-primary-500: #0a3d62;
+	/* Main primary color */
+	--color-primary-600: #092f4b;
+	--color-primary-700: #072035;
+	--color-primary-800: #04101a;
+	--color-primary-900: #02080d;
+
+	/* Accent colors */
+	--color-accent-50: #fef6e7;
+	--color-accent-100: #fdecce;
+	--color-accent-200: #fbd99d;
+	--color-accent-300: #f9c66c;
+	--color-accent-400: #f7b33b;
+	--color-accent-500: #f39c12;
+	/* Main accent color */
+	--color-accent-600: #c27d0e;
+	--color-accent-700: #915e0a;
+	--color-accent-800: #613f07;
+	--color-accent-900: #301f03;
+
+	/* Status colors */
+	--color-success-500: #10b981;
+	--color-warning-500: #f59e0b;
+	--color-error-500: #ef4444;
+
+	/* Spacing */
+	--spacing-128: 32rem;
+
+	/* Animations */
+	--animate-fade-in-up: fadeInUp 0.6s ease-out forwards;
+	--animate-slide-in-right: slideInRight 0.6s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+	0% {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes slideInRight {
+	0% {
+		opacity: 0;
+		transform: translateX(20px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+.btn-primary-with-outline {
+	@apply btn btn-primary border-1 border-white;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply font-sans;
+	margin: 0;
+	min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	@apply font-display font-semibold;
+	line-height: 1.2;
+}
+
+h1 {
+	@apply text-3xl md:text-4xl lg:text-5xl;
+}
+
+h2 {
+	@apply text-2xl md:text-3xl;
+}
+
+h3 {
+	@apply text-xl md:text-2xl;
+}
+
+p {
+	@apply leading-relaxed;
+}
+
+.reveal {
+	opacity: 0;
+	transform: translateY(20px);
+	transition: all 0.6s ease-out;
+}
+
+.reveal.active {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.section {
+	@apply py-16 md:py-24;
+}

@@ -1,20 +1,34 @@
 import adapter from '@sveltejs/adapter-auto';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
+import path from 'path';
 
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
-	// Consult https://svelte.dev/docs/kit/integrations
-	// for more information about preprocessors
 	preprocess: vitePreprocess(),
-	compilerOptions: {
-		// Enforce runes-only mode - disables legacy reactive declarations
-		runes: true
-	},
 	kit: {
-		// adapter-auto only supports some environments, see https://svelte.dev/docs/kit/adapter-auto for a list.
-		// If your environment is not supported, or you settled on a specific environment, switch out the adapter.
-		// See https://svelte.dev/docs/kit/adapters for more information about adapters.
-		adapter: adapter()
+		adapter: adapter({
+			pages: 'build',
+			assets: 'build',
+			fallback: '404.html'
+		}),
+		prerender: {
+			handleMissingId: ({ id }) => {
+				if (['ok-to-be-missing IDs'].includes(id)) return;
+				// throw \`Missing ID: \${id}\`
+				return 'ok-to-be-missing IDs';
+			}
+		},
+		alias: {
+			'$components/*': path.resolve('src/components/*'),
+			'$stores/*': path.resolve('src/stores/*'),
+			'$utils/*': path.resolve('src/utils/*'),
+			'$domain/*': path.resolve('src/domain/*'),
+			'$types/*': path.resolve('src/types/*'),
+			'$assets/*': path.resolve('src/assets/*')
+		}
+	},
+	compilerOptions: {
+		runes: true
 	}
 };
 

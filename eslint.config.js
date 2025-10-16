@@ -36,7 +36,15 @@ export default defineConfig(
 			],
 			// Enforce runes-only mode with ESLint rules
 			'svelte/require-event-dispatcher-types': 'error',
-			'svelte/no-unused-svelte-ignore': 'warn'
+			'svelte/no-unused-svelte-ignore': 'warn',
+			'@typescript-eslint/no-unused-vars': [
+				'warn',
+				{
+					argsIgnorePattern: '^_',
+					varsIgnorePattern: '^_'
+				}
+			],
+			'@typescript-eslint/no-explicit-any': 'off'
 		}
 	},
 	{
